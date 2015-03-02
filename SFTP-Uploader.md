@@ -4,7 +4,7 @@
 1. Make your private key with <code>ssh-keygen</code>
     1. Do **not** use a passphrase. 
     2. You can save the file where you want
-2. Upload the public key to the remote server with <code>cat _your-key\_rsa.pub_ | ssh remoteUserName@host.com 'cat >> .ssh/authorized_keys'. Here you can read more [detailed instructions](http://www.linuxproblem.org/art_9.html).
+2. Upload the public key to the remote server with <code>cat _your-key\_rsa.pub_ | ssh remoteUserName@host.com 'cat >> .ssh/authorized_keys'</code>. Here you can read more [detailed instructions](http://www.linuxproblem.org/art_9.html).
     1. You may have to log in to the remote server and use <code>chmod 700 .ssh</code>.
 
 ## Set up your config
